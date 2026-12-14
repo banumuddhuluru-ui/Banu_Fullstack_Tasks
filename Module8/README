@@ -1,4 +1,4 @@
-# Module 6 – Bookstore API Testing
+# Module 8 – Bookstore API Testing
 
 ## 📌 Project Overview
 This module focuses on testing Bookstore REST API endpoints using different HTTP methods. The project includes test cases to verify API functionality, request validation, response status codes, and expected results.
